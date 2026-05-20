@@ -1,0 +1,6 @@
+{
+  "name": "Brahmana Samskara Grantha",
+  "description": "An interactive, multilingual PWA guidebook for Brahmin traditions, Antyeshti death rites, ancestral rituals, and yearly Shraddhas in Kannada and English.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

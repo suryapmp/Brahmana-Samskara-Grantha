@@ -1,0 +1,22 @@
+{
+  "short_name": "SamskaraGrantha",
+  "name": "Brahmana Samskara Grantha - ಬ್ರಾಹ್ಮಣ ಸಂಸ್ಕಾರ ಗ್ರಂಥ",
+  "description": "Multilingual eBook and knowledge application on Brahmin life rites, Antyeshti, and ancestral rituals.",
+  "icons": [
+    {
+      "src": "https://img.icons8.com/color/192/000000/temple.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "https://img.icons8.com/color/512/000000/temple.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#FDFBF7",
+  "theme_color": "#8B0000",
+  "display": "standalone",
+  "orientation": "portrait"
+}
